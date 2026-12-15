@@ -1,27 +1,1252 @@
 <!DOCTYPE html>
-
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>CampusConnect | Inclusive Student Learning Support</title><style>
-:root{--ink:#152a3d;--muted:#47576a;--accent:#076459;--paper:#f5f7f5;--white:#fff;--line:#d8e2df}*{box-sizing:border-box}body{margin:0;font:1rem/1.65 system-ui,sans-serif;background:var(--paper);color:var(--ink)}a{color:#075d56;text-underline-offset:3px}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b15a00;outline-offset:4px}header{background:#102c3b;color:white}nav{max-width:1120px;margin:auto;padding:1rem 1.4rem;display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;align-items:center}nav a{color:white;text-decoration:none}nav a:hover{text-decoration:underline}.brand{font-weight:800;margin-right:auto;font-size:1.2rem}.hero{max-width:1120px;margin:auto;padding:4rem 1.4rem 3.5rem;display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:center}.eyebrow{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:750;color:#a6ead7}.hero h1{font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.04;margin:.6rem 0 1rem;letter-spacing:-.045em}.hero p{max-width:55ch;color:#e3ecec}.cta{display:inline-block;background:#b9efda;color:#12392e;font-weight:750;padding:.8rem 1rem;border-radius:.5rem;text-decoration:none}.preview{background:white;color:var(--ink);border-radius:1.2rem;padding:1.3rem;box-shadow:0 12px 30px #0003}.preview p{color:var(--muted);margin:.2rem 0}.mini{border-left:4px solid var(--accent);padding:.6rem .8rem;background:#eef5f1;margin:.65rem 0;border-radius:0 .45rem .45rem 0}.mini strong{display:block}main{max-width:1120px;margin:auto;padding:1.4rem}section{scroll-margin-top:1rem;padding:2.5rem 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.18;letter-spacing:-.025em;margin:.25rem 0 1rem}h3{line-height:1.25;margin:.3rem 0 .65rem}p{max-width:76ch}.kicker{color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:.09em;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}.tile{background:white;border:1px solid var(--line);padding:1.2rem;border-radius:.8rem}.tile p{margin:.3rem 0}.note{border-left:4px solid #a56315;padding:.8rem 1rem;background:#fff5e6;color:#59370c}.stat{font-size:2.6rem;line-height:1.1;font-weight:850;color:var(--accent)}.bar{height:10px;background:#dfe9e5;border-radius:8px;margin:.6rem 0}.bar span{display:block;background:var(--accent);height:100%;border-radius:8px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:white}th,td{padding:.65rem .8rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#e0eee8}button,select,input{font:inherit}button,select{border:1px solid #637b77;background:white;color:var(--ink);border-radius:.4rem;padding:.5rem .8rem}button{cursor:pointer}button[aria-pressed=true]{background:var(--accent);color:white}.controls{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.demo article{margin:.65rem 0}.status{font-weight:700;color:#075d56}.small{font-size:.9rem;color:var(--muted)}footer{background:#102c3b;color:white;padding:2rem 1.4rem}footer p{margin:auto;max-width:1120px}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:white;color:#102c3b;padding:.8rem;z-index:10}.photo{width:65px;height:65px;display:grid;place-items:center;background:#e0eee8;border-radius:50%;font-weight:800}.light .preview{box-shadow:none}.light .hero{grid-template-columns:1fr}.light .preview{display:none}[hidden]{display:none!important}@media(max-width:680px){.hero{grid-template-columns:1fr;padding:2.3rem 1.2rem}.hero h1{font-size:2.65rem}section{padding:1.8rem 0}nav{gap:.55rem .85rem}.brand{width:100%}}@media print{nav,.cta,.controls{display:none}.hero{padding:1rem;display:block}header,footer{background:white;color:black}.hero p,.eyebrow{color:black}.preview{display:none}section{break-inside:avoid}body{background:white}}
-</style><meta content="CampusConnect is a student-led project exploring inclusive academic information management and learning support." name="description"/><style>
-:root{--ink:#162e39;--muted:#425b64;--accent:#096459;--paper:#f7faf8;--line:#d9e4e0}html{scroll-behavior:smooth}body{font:1rem/1.65 system-ui,sans-serif}header{background:#102c3b}header nav{max-width:1200px;border-bottom:1px solid #ffffff25;padding:1.2rem 1.6rem} .brand{font-size:1.4rem;letter-spacing:-.045em}.brand span{color:#a6ead7}.hero{max-width:1200px;min-height:510px;padding:4.5rem 1.6rem;gap:3rem}.hero h1{font-size:clamp(2.8rem,6.2vw,5.4rem);letter-spacing:-.07em}.hero h1 em{color:#b9efda;font-style:normal}.hero-sub{font-size:1.18rem;font-weight:650}.hero-actions{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.secondary-cta{color:white;font-weight:650}.micro{font-size:.78rem}.preview{border:1px solid #cde0d9;border-radius:1.25rem;box-shadow:0 20px 60px #0004;padding:1.5rem;transform:rotate(-1deg)}.preview-top,.dash-header,.entry-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}.demo-tag{border:1px solid #b5d7c8;color:#175b49;background:#e6f4ee;border-radius:20px;padding:.18rem .65rem;font-size:.78rem;font-weight:700}.preview h3{font-size:1.55rem;margin:1rem 0}.preview-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:1rem 0}.preview-stats div{background:#eaf3ef;border-radius:.65rem;padding:.8rem;display:flex;flex-direction:column;gap:.15rem}.preview-stats strong{font-size:1.8rem;line-height:1.1;color:#095f54}.preview-stats span{font-size:.82rem;color:#34555d}.mini{border-left:4px solid #ba791c;background:#fff6e7;padding:.8rem}.mini.normal{border-left-color:#098273;background:#eef6f2}.mini p{font-size:.9rem}.project-index{padding:2rem 0 1rem}.project-index nav{padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}.project-index nav a{color:#174b47;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:.65rem;padding:.75rem;display:flex;gap:.6rem;align-items:center;font-size:.91rem;font-weight:650}.project-index nav a:hover{background:#e7f3ee}.project-index nav a span{color:#096459;font-weight:800}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.choice{border:1px solid var(--line);border-radius:.8rem;background:white;padding:1.2rem}.choice span{font-size:.8rem;font-weight:700;color:#42605e}.choice.selected{grid-column:1/-1;background:#e2f2e9;border-color:#89bfa7}.choice p{margin:.25rem 0}.callout{border-left:4px solid #0b7867;background:#e7f2ec;padding:1rem 1.2rem;max-width:none;border-radius:0 .5rem .5rem 0}.journey{display:flex;align-items:center;gap:.75rem;margin-top:1.3rem}.journey div{flex:1;background:#e7f1ee;padding:1rem;border-radius:.75rem}.journey small,.journey strong{display:block}.journey small{color:#42605e;margin-bottom:.3rem}.grid{margin:1rem 0}.tile{box-shadow:0 3px 10px #163b2b05}.subheading{margin-top:1.5rem}main{max-width:1200px;padding:0 1.6rem}section{padding:3.5rem 0}section h2{font-size:clamp(1.9rem,4vw,2.65rem)}.tablewrap{border:1px solid var(--line);border-radius:.7rem;margin:1.3rem 0}caption{text-align:left;padding:.75rem;background:#edf4f1;color:#34555d;font-size:.9rem}tbody th{background:white}tr.chosen td,tr.chosen th{background:#dff2e8;font-weight:700}.dashboard{background:#eaf2ef;border:1px solid #c5dcd1;border-radius:1.2rem;padding:1.4rem}.dash-header h3{font-size:1.65rem}.dashboard .preview-stats div{background:white}.dashboard .entry{border-left:4px solid #bb7517}.dashboard .entry[data-priority=normal]{border-left-color:#168575}.entry h3{font-size:1.12rem}.status{color:#784300;font-size:.85rem}.normal-status{color:#096459}.review{font-size:.86rem;display:flex;align-items:center;gap:.3rem}.review input{width:20px;height:20px;accent-color:#096459}.reviewed h3{text-decoration:line-through}.photo{width:88px;height:88px;object-fit:cover}.footer-inner{display:flex;gap:1.5rem;justify-content:space-between;align-items:center;max-width:1200px;margin:auto;flex-wrap:wrap}.footer-inner p{font-size:.9rem;margin:.3rem 0}.footer-inner a{color:#b9efda}.light .preview{display:none}.light .hero{min-height:auto}.light .tile,.light .dashboard{box-shadow:none}.light .dashboard{background:white}.light .entry{border-radius:0}.light .preview-stats div{border:1px solid var(--line)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media(max-width:760px){.hero{min-height:auto;padding:2.5rem 1.2rem;gap:1.8rem}.preview{transform:none}.project-index nav{grid-template-columns:repeat(2,minmax(0,1fr))}.choices{grid-template-columns:1fr}.journey{flex-direction:column;align-items:stretch}.journey>span{text-align:center;transform:rotate(90deg)}main{padding:0 1rem}section{padding:2rem 0}.dashboard{padding:.85rem}.preview-stats div{padding:.55rem}.preview-stats span{font-size:.75rem}.controls button,.controls select{min-height:44px}}@media print{.project-index{display:none}.preview{display:none}}
-</style></head><body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="#">Campus<span>Connect.</span></a><a href="#issue">Project</a><a href="#findings">Research</a><a href="#solution">Solution</a><a href="#demo">Prototype</a><a href="#team">Team</a></nav><div class="hero"><div><div class="eyebrow">LDCW6123 / T2630 / Theme 4</div><h1>Less noise.<br/><em>More clarity.</em></h1><p class="hero-sub">Enhancing Student Learning Support Through Inclusive Digital Academic Information Management</p><p>Find what matters, organize academic deadlines and make learning information easier to access. A student-led concept that complements existing university services.</p><div class="hero-actions"><a class="cta" href="#demo">Try the prototype <span aria-hidden="true">↗</span></a><a class="secondary-cta" href="#issue">Explore the project ↓</a></div><p class="micro">Independent student project · No live university integration</p></div><div aria-label="Illustrative dashboard preview" class="preview"><div class="preview-top"><span class="small">CAMPUSCONNECT / STUDENT VIEW</span><span class="demo-tag">Concept</span></div><h3>Focus on what matters.</h3><div class="preview-stats"><div><strong>3</strong><span>Updates</span></div><div><strong>2</strong><span>Priority</span></div><div><strong>1</strong><span>Resource</span></div></div><div class="mini"><strong>Assignment submission reminder</strong><p>High priority · Deadline</p></div><div class="mini"><strong>Check a timetable change</strong><p>High priority · Class update</p></div><div class="mini normal"><strong>Weekly learning materials</strong><p>Normal priority · Resource</p></div><p class="small">Illustrative content only.</p></div></div></header><main id="main"><div class="project-index"><div><span class="kicker">The project journey</span><h2>From issue to solution.</h2></div><nav aria-label="Project report sections"><a href="#issue"><span>01</span>Issue selection</a><a href="#problem"><span>02</span>Problem identification</a><a href="#inclusion"><span>03</span>Digital inclusion</a><a href="#findings"><span>04</span>Information &amp; findings</a><a href="#audience"><span>05</span>Target audience</a><a href="#solution"><span>06</span>Technology &amp; solution</a><a href="#presence"><span>07</span>Digital presence</a><a href="#direction"><span>08</span>Final direction</a></nav></div>
-<section id="issue"><div class="kicker">01 · Issue selection</div><h2>Why student learning support?</h2><p>Under Theme 4 — Empowering People: Learning, Health and Digital Inclusion — the project focuses on <strong>Student Learning Support</strong>. Academic information overload is the specific problem within this issue.</p><div class="choices"><div class="choice selected"><span>A / Selected issue</span><h3>Student Learning Support</h3><p>Relevant to university students, accessible for research and suitable for inclusive digital solutions.</p></div><div class="choice"><span>B</span><h3>Digital Literacy Among Different Age Groups</h3><p>Support users with different digital skills.</p></div><div class="choice"><span>C</span><h3>Mental Health Awareness</h3><p>Improve awareness of support resources.</p></div><div class="choice"><span>D</span><h3>Healthy Lifestyle Awareness</h3><p>Encourage healthier everyday habits.</p></div><div class="choice"><span>E</span><h3>Helping People with Limited Access to Digital Technology</h3><p>Address device, connectivity and affordability barriers.</p></div></div><p class="callout"><strong>Selected direction:</strong> support learning by improving the organization and accessibility of academic information. The alternatives above reflect the project planning framework; add actual Whiteboard feedback to the collaboration record.</p></section>
-<section id="problem"><div class="kicker">02 · Problem identification</div><h2>When information becomes a barrier</h2><p>University students may need to consult learning platforms, email, portals and messaging channels to find academic updates. Fragmentation, repeated messages and unclear priority can make important information harder to identify. The potential consequences include missed updates, unnecessary checking and increased stress. The extent of this issue among MMU students must be established through local research.</p><div class="grid"><div class="tile"><h3>Fragmentation</h3><p>Different sources require repeated checking.</p></div><div class="tile"><h3>Notification overload</h3><p>High message volume can obscure urgent tasks.</p></div><div class="tile"><h3>Unequal access</h3><p>Device, connectivity, language and accessibility barriers can affect participation.</p></div></div><p><strong>Objective:</strong> explore barriers, evaluate alternatives and propose a feasible way to organize academic updates while preserving access to original sources.</p><div class="journey"><div><small>Root causes</small><strong>Fragmented sources<br/>Excessive notifications</strong></div><span aria-hidden="true">→</span><div><small>Core problem</small><strong>Academic information overload</strong></div><span aria-hidden="true">→</span><div><small>Potential impacts</small><strong>Missed deadlines<br/>Reduced learning efficiency</strong></div></div></section>
-<section id="inclusion"><div class="kicker">03 · Digital inclusion and exclusion</div><h2>Access is more than connectivity</h2><p>Digital inclusion concerns equitable access, skills and meaningful use. Exclusion can arise from technology, cost, disability, language and usability barriers. The digital divide involves differences in access, competence and outcomes.</p><div class="grid"><div class="tile"><h3>Limited data / older devices</h3><p>Use a lightweight, text-first interface without mandatory video or app installation.</p></div><div class="tile"><h3>Visual or motor access needs</h3><p>Use descriptive headings, visible focus, contrast and keyboard-operable controls.</p></div><div class="tile"><h3>Digital literacy / language</h3><p>Use plain English, clear labels and optional language guidance.</p></div><div class="tile"><h3>Time and attention constraints</h3><p>Offer prioritized information and optional digests rather than constant notifications.</p></div></div><div class="grid three"><div class="tile"><h3>Access divide</h3><p>Unequal connectivity and device availability.</p></div><div class="tile"><h3>Skills divide</h3><p>Different abilities to navigate and interpret digital information.</p></div><div class="tile"><h3>Outcome divide</h3><p>Different benefits from digital learning even when access exists.</p></div></div></section>
-<section id="findings"><div class="kicker">04 · Information and findings</div><h2>Evidence to guide design</h2><p>Malaysia's 2025 household internet access figures show a geographic access gap. These figures are national household statistics, not estimates of MMU student connectivity.</p><div class="grid"><div class="tile"><div class="stat">99.0%</div><div>Urban households</div><div class="bar"><span style="width:99%"></span></div></div><div class="tile"><div class="stat">90.7%</div><div>Rural households</div><div class="bar"><span style="width:90.7%"></span></div></div></div><p class="small">Source: <a href="https://www.dosm.gov.my/portal-main/release-content/ict-use-and-access-by-individuals-and-households-survey-report-2025">DOSM ICT Use and Access Survey 2025</a>. Difference: 8.3 percentage points.</p><div class="grid"><div class="tile"><h3>Academic research</h3><p>Research on university data management and platform use identifies information accumulation and notification challenges. These studies provide context, not MMU-specific prevalence.</p><p><a href="https://doi.org/10.1080/0144929X.2022.2126948">University-based digital data study</a> · <a href="https://doi.org/10.1080/17439884.2024.2414055">Student platformisation study</a></p></div><div class="tile"><h3>Existing services</h3><p>MMU already provides eBwise, an online portal and a mobile app with announcements. Our concept focuses on prioritization and accessibility rather than replacing these services.</p><p><a href="https://nice.mmu.edu.my/services/">MMU NICE services</a></p></div></div><h3>Local research</h3><div class="note"><strong>Student survey — results not supplied.</strong><p>Local prevalence and feature preferences have not been established in the materials available for this website. Add actual sample size, dates, results and limitations here if your group conducted a survey. The national statistics and published studies above provide context only.</p></div></section>
-<section id="audience"><div class="kicker">05 · Target audience</div><h2>Designed around student needs</h2><div class="grid"><div class="tile"><h3>Primary · University students</h3><p>Need reliable deadlines, relevant updates and a simple way to manage academic information. Prioritize mobile usability and clear labels.</p></div><div class="tile"><h3>Secondary · Academic staff</h3><p>May benefit from clearer routes to official information, fewer repeated questions and a transparent distinction between summaries and original notices.</p></div><div class="tile"><h3>Inclusion priority</h3><p>Students with limited connectivity, older devices, accessibility needs, language barriers or restricted time.</p></div></div><p class="small">These are proposed audience segments. Validate them using actual student feedback.</p><h3 class="subheading">Illustrative student personas</h3><div class="grid"><div class="tile"><h3>First-year student</h3><p>Unfamiliar with platforms → needs clear navigation and resource links.</p></div><div class="tile"><h3>Working student</h3><p>Limited time → needs priority updates and deadline organization.</p></div><div class="tile"><h3>Limited connectivity</h3><p>Restricted data → needs lightweight, text-first content.</p></div><div class="tile"><h3>Assistive technology user</h3><p>Accessibility barriers → needs labelled controls and keyboard navigation.</p></div></div></section>
-<section id="solution"><div class="kicker">06 · Technology and solution</div><h2>Organize, prioritize, verify</h2><p>CampusConnect proposes an inclusive academic dashboard with a priority feed, deadline tracker, subject filtering, daily digest and official source links. The following preliminary evaluation compares five alternatives using a 1–5 scale (higher is better).</p><div aria-label="Proposed solution evaluation" class="tablewrap" role="region" tabindex="0"><table><caption>Illustrative evaluation — replace with actual Whiteboard scores if different.</caption><thead><tr><th scope="col">Solution</th><th scope="col">Impact</th><th scope="col">Feasibility</th><th scope="col">Inclusion</th><th scope="col">Total /15</th></tr></thead><tbody><tr class=""><th scope="row">Academic chatbot</th><td>4</td><td>3</td><td>3</td><td>10</td></tr><tr class=""><th scope="row">Deadline tracker</th><td>4</td><td>5</td><td>4</td><td>13</td></tr><tr class=""><th scope="row">Daily digest</th><td>4</td><td>4</td><td>4</td><td>12</td></tr><tr class="chosen"><th scope="row">Academic dashboard</th><td>5</td><td>4</td><td>5</td><td>14</td></tr><tr class=""><th scope="row">Browser extension</th><td>3</td><td>3</td><td>2</td><td>8</td></tr></tbody></table></div><p class="callout"><strong>Why the dashboard?</strong> It can combine the tracker and digest while prioritizing accessible, mobile-friendly use. Chatbot accuracy and browser-extension mobile limitations are reasons to defer those approaches.</p><div class="grid"><div class="tile"><h3>Priority feed</h3><p>Highlight urgent deadlines with clear textual priority labels and dates.</p></div><div class="tile"><h3>Personal filters</h3><p>Allow users to select categories and see only relevant information.</p></div><div class="tile"><h3>Source verification</h3><p>Retain links to the original official notice and a visible update timestamp.</p></div><div class="tile"><h3>Digest and reminders</h3><p>Propose optional daily summaries; do not send unnecessary alerts by default.</p></div><div class="tile"><h3>Accessible design</h3><p>Text-first layout, contrast, responsive design and keyboard navigation.</p></div><div class="tile"><h3>Privacy by design</h3><p>Avoid collecting credentials or scraping private messages. Any future integration requires authorization.</p></div></div><h3>Feasibility and risk</h3><p>A prototype can use sample content. A real deployment would require approved data access, accountable moderation, update verification and security review. Start with a curated set of public or authorized links; never treat summaries as authoritative replacements.</p><div class="grid"><div class="tile"><h3>Information accuracy</h3><p>Verify curated information, show timestamps and retain official links.</p></div><div class="tile"><h3>Privacy and permissions</h3><p>Do not collect credentials or access private academic systems without authorization.</p></div><div class="tile"><h3>Additional overload</h3><p>Use optional summaries and relevant filters rather than mandatory alerts.</p></div></div></section>
-<section class="demo" id="demo"><div class="kicker">Interactive concept · Not live</div><h2>Your academic dashboard.</h2><p>Try filtering fictional academic updates, marking items as reviewed and enabling text-first mode. No login or real student data is used.</p><div class="dashboard"><div class="dash-header"><div><span class="kicker">Student workspace</span><h3>My academic updates</h3></div><span class="demo-tag">Sample data</span></div><div class="preview-stats"><div><strong id="total-count">5</strong><span>Updates</span></div><div><strong id="priority-count">2</strong><span>Unreviewed priority</span></div><div><strong id="reviewed-count">0</strong><span>Reviewed</span></div></div><div class="controls"><label for="category">Category</label><select id="category"><option value="all">All categories</option><option value="deadline">Deadlines</option><option value="class">Class updates</option><option value="resource">Resources</option><option value="event">Events</option></select><button aria-pressed="false" id="urgent">High priority only</button><button aria-pressed="false" id="simple">Text-first mode</button><button id="reset">Reset demo</button></div><p class="small" id="count" role="status">5 example updates</p><article class="tile entry" data-cat="deadline" data-priority="high"><div class="entry-top"><div class="status">High priority · Deadline</div><label class="review"><input aria-label="Mark Assignment submission reminder as reviewed" type="checkbox"/> Reviewed</label></div><h3>Assignment submission reminder</h3><p>Example: check the official submission instructions before the deadline.</p></article><article class="tile entry" data-cat="class" data-priority="high"><div class="entry-top"><div class="status">High priority · Class update</div><label class="review"><input aria-label="Mark Tutorial timetable change as reviewed" type="checkbox"/> Reviewed</label></div><h3>Tutorial timetable change</h3><p>Example: confirm the revised time with the original lecturer notice.</p></article><article class="tile entry" data-cat="resource" data-priority="normal"><div class="entry-top"><div class="status normal-status">Normal priority · Resource</div><label class="review"><input aria-label="Mark Weekly learning materials as reviewed" type="checkbox"/> Reviewed</label></div><h3>Weekly learning materials</h3><p>Example: organize reading resources into a weekly digest.</p></article><article class="tile entry" data-cat="event" data-priority="normal"><div class="entry-top"><div class="status normal-status">Normal priority · Event</div><label class="review"><input aria-label="Mark Academic skills workshop as reviewed" type="checkbox"/> Reviewed</label></div><h3>Academic skills workshop</h3><p>Example: review the workshop details when convenient.</p></article><article class="tile entry" data-cat="resource" data-priority="normal"><div class="entry-top"><div class="status normal-status">Normal priority · Resource</div><label class="review"><input aria-label="Mark Digital accessibility guide as reviewed" type="checkbox"/> Reviewed</label></div><h3>Digital accessibility guide</h3><p>Example: explore accessible learning resources.</p></article><p class="small"><a href="https://ebwise.mmu.edu.my/">Visit official eBwise</a> · Example items are not actual university announcements.</p><noscript><p>JavaScript is disabled. All sample updates remain readable; interactive controls require JavaScript.</p></noscript></div></section>
-<section id="presence"><div class="kicker">07 · Digital presence planning</div><h2>A purposeful online report</h2><p>A static responsive website is proposed because it is inexpensive to host, easy to access from a browser, and supports a text-first structure without accounts. Navigation follows the eight brainstorming stages, with a prototype and references. The intended tone is clear, student-friendly and evidence-based.</p><div class="grid"><div class="tile"><h3>Accessibility target</h3><p>Follow applicable WCAG 2.2 AA criteria, including text contrast, keyboard operation, visible focus and reflow. Test before claiming conformance.</p><a href="https://www.w3.org/TR/WCAG22/">W3C WCAG 2.2</a></div><div class="tile"><h3>Communication strategy</h3><p>Use concise headings, plain language, contextual source links, clearly labelled sample data and a consistent visual identity.</p></div><div class="tile"><h3>Evaluation plan</h3><p>Ask consenting students to locate a sample deadline, filter a feed and open a source. Record task success and feedback; compare with the baseline where practical.</p></div></div><p class="callout"><strong>Platform choice: GitHub Pages.</strong> A static HTML, CSS and JavaScript website supports custom accessible controls and versioned group contributions without requiring a database or app installation.</p></section>
-<section id="direction"><div class="kicker">08 · Final direction</div><h2>One clearer way to access academic information</h2><p>CampusConnect proposes a lightweight and inclusive academic information organization layer for university students. It aims to improve visibility of important updates, reduce unnecessary checking and retain access to official sources. Actual benefits remain to be tested.</p><div class="tile"><h3>Final project scope</h3><p><strong>Title:</strong> CampusConnect: Enhancing Student Learning Support Through Inclusive Digital Academic Information Management</p><p><strong>Audience:</strong> University students, particularly those facing information management and digital access barriers.</p><p><strong>Solution:</strong> An inclusive academic dashboard with organized resources, priority filtering and deadline tracking.</p><p><strong>Expected impact:</strong> Improved academic organization and more equitable access. Actual effectiveness requires evaluation.</p></div></section>
-<section id="team"><div class="kicker">Team and individual declarations</div><h2>Meet the project team</h2><p>Meet the contributors to CampusConnect. Each member's real name, photograph, student ID, assigned tasks and individual contribution statement must be provided before submission.</p><div class="grid" id="members">
-<article class="tile member" data-member="1"><img alt="Placeholder for member 1 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/><h3>[Member 1 — Full name]</h3><p>Student ID: [ID]</p><p>Assigned tasks: [actual tasks]</p><p>Individual contribution: [own write-up and evidence]</p></article>
-<article class="tile member" data-member="2"><img alt="Placeholder for member 2 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/><h3>[Member 2 — Full name]</h3><p>Student ID: [ID]</p><p>Assigned tasks: [actual tasks]</p><p>Individual contribution: [own write-up and evidence]</p></article>
-<article class="tile member" data-member="3"><img alt="Placeholder for member 3 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/><h3>[Member 3 — Full name]</h3><p>Student ID: [ID]</p><p>Assigned tasks: [actual tasks]</p><p>Individual contribution: [own write-up and evidence]</p></article>
-<article class="tile member" data-member="4"><img alt="Placeholder for member 4 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/><h3>[Member 4 — Full name]</h3><p>Student ID: [ID]</p><p>Assigned tasks: [actual tasks]</p><p>Individual contribution: [own write-up and evidence]</p></article>
-<article class="tile member" data-member="5"><img alt="Placeholder for member 5 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/><h3>[Member 5 — Full name]</h3><p>Student ID: [ID]</p><p>Assigned tasks: [actual tasks]</p><p>Individual contribution: [own write-up and evidence]</p></article>
-<article class="tile member" data-member="6"><img alt="Placeholder for member 6 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/><h3>[Member 6 — Full name]</h3><p>Student ID: [ID]</p><p>Assigned tasks: [actual tasks]</p><p>Individual contribution: [own write-up and evidence]</p></article>
-</div><p class="small">Remove the sixth card if there are five members. Use actual consented photos with meaningful alternative text.</p><h3>Collaboration record</h3><p>[Add actual Whiteboard link, key iteration evidence, dates, and team-approved contribution records.]</p><div class="note"><strong>Whiteboard evidence:</strong> add the actual share link, screenshot and a short description of a real decision or refinement. Do not present sample discussion prompts as completed collaboration.</div></section>
-<section id="refs"><div class="kicker">Sources</div><h2>References</h2><p>Department of Statistics Malaysia. <a href="https://www.dosm.gov.my/portal-main/release-content/ict-use-and-access-by-individuals-and-households-survey-report-2025">ICT Use and Access by Individuals and Households Survey Report, 2025.</a></p><p><a href="https://doi.org/10.1080/0144929X.2022.2126948">How do students use digital technology to manage their university-based data: strategies, accumulation difficulties and feelings of overload?</a></p><p><a href="https://doi.org/10.1080/17439884.2024.2414055">The student as user: mapping student experiences of platformisation in higher education.</a></p><p>Multimedia University. <a href="https://nice.mmu.edu.my/services/">NICE Services.</a></p><p>World Wide Web Consortium. <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2.</a></p><p class="small">Verify full publication metadata and apply the citation style requested by your lecturer. All interface examples are original fictional content; no third-party photos are used in this starter.</p></section></main><footer><div class="footer-inner"><div><strong>CampusConnect.</strong><p>One Campus. One Connection. No Student Left Behind.</p></div><p>LDCW6123 · T2630 · Independent student project<br/>Not an official MMU service.</p><a href="#">Back to top ↑</a></div></footer><script>const cat=document.getElementById('category'),urgent=document.getElementById('urgent'),simple=document.getElementById('simple'),entries=[...document.querySelectorAll('.entry')];
-function update(){let n=0,reviewed=0,priority=0;for(const e of entries){const done=e.querySelector('input').checked;e.classList.toggle('reviewed',done);reviewed+=Number(done);priority+=Number(!done&&e.dataset.priority==='high');e.hidden=!(cat.value==='all'||cat.value===e.dataset.cat)||(urgent.getAttribute('aria-pressed')==='true'&&e.dataset.priority!=='high');if(!e.hidden)n++;}document.getElementById('count').textContent=n===0?'No example updates match these filters.':`${n} example update${n===1?'':'s'}`;document.getElementById('reviewed-count').textContent=reviewed;document.getElementById('priority-count').textContent=priority;}
-cat.addEventListener('change',update);urgent.addEventListener('click',()=>{urgent.setAttribute('aria-pressed',String(urgent.getAttribute('aria-pressed')!=='true'));update()});simple.addEventListener('click',()=>{const on=simple.getAttribute('aria-pressed')!=='true';simple.setAttribute('aria-pressed',String(on));document.body.classList.toggle('light',on)});entries.forEach(e=>e.querySelector('input').addEventListener('change',update));document.getElementById('reset').addEventListener('click',()=>{cat.value='all';urgent.setAttribute('aria-pressed','false');simple.setAttribute('aria-pressed','false');document.body.classList.remove('light');entries.forEach(e=>e.querySelector('input').checked=false);update()});update();</script></body></html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   CampusConnect | Inclusive Student Learning Support
+  </title>
+  <meta content="CampusConnect is a student-led project exploring inclusive academic information management and learning support." name="description"/>
+  <link href="assets/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <header>
+   <nav aria-label="Main navigation">
+    <a class="brand" href="#">
+     Campus
+     <span>
+      Connect.
+     </span>
+    </a>
+    <a href="#issue">
+     Project
+    </a>
+    <a href="#findings">
+     Research
+    </a>
+    <a href="#solution">
+     Solution
+    </a>
+    <a href="#demo">
+     Prototype
+    </a>
+    <a href="#team">
+     Team
+    </a>
+   </nav>
+   <div class="hero">
+    <div>
+     <div class="eyebrow">
+      LDCW6123 / T2630 / Theme 4
+     </div>
+     <h1>
+      Less noise.
+      <br/>
+      <em>
+       More clarity.
+      </em>
+     </h1>
+     <p class="hero-sub">
+      Enhancing Student Learning Support Through Inclusive Digital Academic Information Management
+     </p>
+     <p>
+      Find what matters, organize academic deadlines and make learning information easier to access. A student-led concept that complements existing university services.
+     </p>
+     <div class="hero-actions">
+      <a class="cta" href="#demo">
+       Try the prototype
+       <span aria-hidden="true">
+        &nearrow;
+       </span>
+      </a>
+      <a class="secondary-cta" href="#issue">
+       Explore the project &darr;
+      </a>
+     </div>
+     <p class="micro">
+      Independent student project &middot; No live university integration
+     </p>
+    </div>
+    <div aria-label="Illustrative dashboard preview" class="preview">
+     <div class="preview-top">
+      <span class="small">
+       CAMPUSCONNECT / STUDENT VIEW
+      </span>
+      <span class="demo-tag">
+       Concept
+      </span>
+     </div>
+     <h3>
+      Focus on what matters.
+     </h3>
+     <div class="preview-stats">
+      <div>
+       <strong>
+        3
+       </strong>
+       <span>
+        Updates
+       </span>
+      </div>
+      <div>
+       <strong>
+        2
+       </strong>
+       <span>
+        Priority
+       </span>
+      </div>
+      <div>
+       <strong>
+        1
+       </strong>
+       <span>
+        Resource
+       </span>
+      </div>
+     </div>
+     <div class="mini">
+      <strong>
+       Assignment submission reminder
+      </strong>
+      <p>
+       High priority &middot; Deadline
+      </p>
+     </div>
+     <div class="mini">
+      <strong>
+       Check a timetable change
+      </strong>
+      <p>
+       High priority &middot; Class update
+      </p>
+     </div>
+     <div class="mini normal">
+      <strong>
+       Weekly learning materials
+      </strong>
+      <p>
+       Normal priority &middot; Resource
+      </p>
+     </div>
+     <p class="small">
+      Illustrative content only.
+     </p>
+    </div>
+   </div>
+  </header>
+  <main id="main">
+   <div class="project-index">
+    <div>
+     <span class="kicker">
+      The project journey
+     </span>
+     <h2>
+      From issue to solution.
+     </h2>
+    </div>
+    <nav aria-label="Project report sections">
+     <a href="#issue">
+      <span>
+       01
+      </span>
+      Issue selection
+     </a>
+     <a href="#problem">
+      <span>
+       02
+      </span>
+      Problem identification
+     </a>
+     <a href="#inclusion">
+      <span>
+       03
+      </span>
+      Digital inclusion
+     </a>
+     <a href="#findings">
+      <span>
+       04
+      </span>
+      Information &amp; findings
+     </a>
+     <a href="#audience">
+      <span>
+       05
+      </span>
+      Target audience
+     </a>
+     <a href="#solution">
+      <span>
+       06
+      </span>
+      Technology &amp; solution
+     </a>
+     <a href="#presence">
+      <span>
+       07
+      </span>
+      Digital presence
+     </a>
+     <a href="#direction">
+      <span>
+       08
+      </span>
+      Final direction
+     </a>
+    </nav>
+   </div>
+   <section id="issue">
+    <div class="kicker">
+     01 &middot; Issue selection
+    </div>
+    <h2>
+     Why student learning support?
+    </h2>
+    <p>
+     Under Theme 4 &mdash; Empowering People: Learning, Health and Digital Inclusion &mdash; the project focuses on
+     <strong>
+      Student Learning Support
+     </strong>
+     . Academic information overload is the specific problem within this issue.
+    </p>
+    <div class="choices">
+     <div class="choice selected">
+      <span>
+       A / Selected issue
+      </span>
+      <h3>
+       Student Learning Support
+      </h3>
+      <p>
+       Relevant to university students, accessible for research and suitable for inclusive digital solutions.
+      </p>
+     </div>
+     <div class="choice">
+      <span>
+       B
+      </span>
+      <h3>
+       Digital Literacy Among Different Age Groups
+      </h3>
+      <p>
+       Support users with different digital skills.
+      </p>
+     </div>
+     <div class="choice">
+      <span>
+       C
+      </span>
+      <h3>
+       Mental Health Awareness
+      </h3>
+      <p>
+       Improve awareness of support resources.
+      </p>
+     </div>
+     <div class="choice">
+      <span>
+       D
+      </span>
+      <h3>
+       Healthy Lifestyle Awareness
+      </h3>
+      <p>
+       Encourage healthier everyday habits.
+      </p>
+     </div>
+     <div class="choice">
+      <span>
+       E
+      </span>
+      <h3>
+       Helping People with Limited Access to Digital Technology
+      </h3>
+      <p>
+       Address device, connectivity and affordability barriers.
+      </p>
+     </div>
+    </div>
+    <p class="callout">
+     <strong>
+      Selected direction:
+     </strong>
+     support learning by improving the organization and accessibility of academic information. The alternatives above reflect the project planning framework; add actual Whiteboard feedback to the collaboration record.
+    </p>
+   </section>
+   <section id="problem">
+    <div class="kicker">
+     02 &middot; Problem identification
+    </div>
+    <h2>
+     When information becomes a barrier
+    </h2>
+    <p>
+     University students may need to consult learning platforms, email, portals and messaging channels to find academic updates. Fragmentation, repeated messages and unclear priority can make important information harder to identify. The potential consequences include missed updates, unnecessary checking and increased stress. The extent of this issue among MMU students must be established through local research.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Fragmentation
+      </h3>
+      <p>
+       Different sources require repeated checking.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Notification overload
+      </h3>
+      <p>
+       High message volume can obscure urgent tasks.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Unequal access
+      </h3>
+      <p>
+       Device, connectivity, language and accessibility barriers can affect participation.
+      </p>
+     </div>
+    </div>
+    <p>
+     <strong>
+      Objective:
+     </strong>
+     explore barriers, evaluate alternatives and propose a feasible way to organize academic updates while preserving access to original sources.
+    </p>
+    <div class="journey">
+     <div>
+      <small>
+       Root causes
+      </small>
+      <strong>
+       Fragmented sources
+       <br/>
+       Excessive notifications
+      </strong>
+     </div>
+     <span aria-hidden="true">
+      &rarr;
+     </span>
+     <div>
+      <small>
+       Core problem
+      </small>
+      <strong>
+       Academic information overload
+      </strong>
+     </div>
+     <span aria-hidden="true">
+      &rarr;
+     </span>
+     <div>
+      <small>
+       Potential impacts
+      </small>
+      <strong>
+       Missed deadlines
+       <br/>
+       Reduced learning efficiency
+      </strong>
+     </div>
+    </div>
+   </section>
+   <section id="inclusion">
+    <div class="kicker">
+     03 &middot; Digital inclusion and exclusion
+    </div>
+    <h2>
+     Access is more than connectivity
+    </h2>
+    <p>
+     Digital inclusion concerns equitable access, skills and meaningful use. Exclusion can arise from technology, cost, disability, language and usability barriers. The digital divide involves differences in access, competence and outcomes.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Limited data / older devices
+      </h3>
+      <p>
+       Use a lightweight, text-first interface without mandatory video or app installation.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Visual or motor access needs
+      </h3>
+      <p>
+       Use descriptive headings, visible focus, contrast and keyboard-operable controls.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Digital literacy / language
+      </h3>
+      <p>
+       Use plain English, clear labels and optional language guidance.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Time and attention constraints
+      </h3>
+      <p>
+       Offer prioritized information and optional digests rather than constant notifications.
+      </p>
+     </div>
+    </div>
+    <div class="grid three">
+     <div class="tile">
+      <h3>
+       Access divide
+      </h3>
+      <p>
+       Unequal connectivity and device availability.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Skills divide
+      </h3>
+      <p>
+       Different abilities to navigate and interpret digital information.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Outcome divide
+      </h3>
+      <p>
+       Different benefits from digital learning even when access exists.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="findings">
+    <div class="kicker">
+     04 &middot; Information and findings
+    </div>
+    <h2>
+     Evidence to guide design
+    </h2>
+    <p>
+     Malaysia's 2025 household internet access figures show a geographic access gap. These figures are national household statistics, not estimates of MMU student connectivity.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <div class="stat">
+       99.0%
+      </div>
+      <div>
+       Urban households
+      </div>
+      <div class="bar">
+       <span style="width:99%">
+       </span>
+      </div>
+     </div>
+     <div class="tile">
+      <div class="stat">
+       90.7%
+      </div>
+      <div>
+       Rural households
+      </div>
+      <div class="bar">
+       <span style="width:90.7%">
+       </span>
+      </div>
+     </div>
+    </div>
+    <p class="small">
+     Source:
+     <a href="https://www.dosm.gov.my/portal-main/release-content/ict-use-and-access-by-individuals-and-households-survey-report-2025">
+      DOSM ICT Use and Access Survey 2025
+     </a>
+     . Difference: 8.3 percentage points.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Academic research
+      </h3>
+      <p>
+       Research on university data management and platform use identifies information accumulation and notification challenges. These studies provide context, not MMU-specific prevalence.
+      </p>
+      <p>
+       <a href="https://doi.org/10.1080/0144929X.2022.2126948">
+        University-based digital data study
+       </a>
+       &middot;
+       <a href="https://doi.org/10.1080/17439884.2024.2414055">
+        Student platformisation study
+       </a>
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Existing services
+      </h3>
+      <p>
+       MMU already provides eBwise, an online portal and a mobile app with announcements. Our concept focuses on prioritization and accessibility rather than replacing these services.
+      </p>
+      <p>
+       <a href="https://nice.mmu.edu.my/services/">
+        MMU NICE services
+       </a>
+      </p>
+     </div>
+    </div>
+    <h3>
+     Local research
+    </h3>
+    <div class="note">
+     <strong>
+      Student survey &mdash; results not supplied.
+     </strong>
+     <p>
+      Local prevalence and feature preferences have not been established in the materials available for this website. Add actual sample size, dates, results and limitations here if your group conducted a survey. The national statistics and published studies above provide context only.
+     </p>
+    </div>
+   </section>
+   <section id="audience">
+    <div class="kicker">
+     05 &middot; Target audience
+    </div>
+    <h2>
+     Designed around student needs
+    </h2>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Primary &middot; University students
+      </h3>
+      <p>
+       Need reliable deadlines, relevant updates and a simple way to manage academic information. Prioritize mobile usability and clear labels.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Secondary &middot; Academic staff
+      </h3>
+      <p>
+       May benefit from clearer routes to official information, fewer repeated questions and a transparent distinction between summaries and original notices.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Inclusion priority
+      </h3>
+      <p>
+       Students with limited connectivity, older devices, accessibility needs, language barriers or restricted time.
+      </p>
+     </div>
+    </div>
+    <p class="small">
+     These are proposed audience segments. Validate them using actual student feedback.
+    </p>
+    <h3 class="subheading">
+     Illustrative student personas
+    </h3>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       First-year student
+      </h3>
+      <p>
+       Unfamiliar with platforms &rarr; needs clear navigation and resource links.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Working student
+      </h3>
+      <p>
+       Limited time &rarr; needs priority updates and deadline organization.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Limited connectivity
+      </h3>
+      <p>
+       Restricted data &rarr; needs lightweight, text-first content.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Assistive technology user
+      </h3>
+      <p>
+       Accessibility barriers &rarr; needs labelled controls and keyboard navigation.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="solution">
+    <div class="kicker">
+     06 &middot; Technology and solution
+    </div>
+    <h2>
+     Organize, prioritize, verify
+    </h2>
+    <p>
+     CampusConnect proposes an inclusive academic dashboard with a priority feed, deadline tracker, subject filtering, daily digest and official source links. The following preliminary evaluation compares five alternatives using a 1&ndash;5 scale (higher is better).
+    </p>
+    <div aria-label="Proposed solution evaluation" class="tablewrap" role="region" tabindex="0">
+     <table>
+      <caption>
+       Illustrative evaluation &mdash; replace with actual Whiteboard scores if different.
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Solution
+        </th>
+        <th scope="col">
+         Impact
+        </th>
+        <th scope="col">
+         Feasibility
+        </th>
+        <th scope="col">
+         Inclusion
+        </th>
+        <th scope="col">
+         Total /15
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr class="">
+        <th scope="row">
+         Academic chatbot
+        </th>
+        <td>
+         4
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         10
+        </td>
+       </tr>
+       <tr class="">
+        <th scope="row">
+         Deadline tracker
+        </th>
+        <td>
+         4
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         13
+        </td>
+       </tr>
+       <tr class="">
+        <th scope="row">
+         Daily digest
+        </th>
+        <td>
+         4
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         12
+        </td>
+       </tr>
+       <tr class="chosen">
+        <th scope="row">
+         Academic dashboard
+        </th>
+        <td>
+         5
+        </td>
+        <td>
+         4
+        </td>
+        <td>
+         5
+        </td>
+        <td>
+         14
+        </td>
+       </tr>
+       <tr class="">
+        <th scope="row">
+         Browser extension
+        </th>
+        <td>
+         3
+        </td>
+        <td>
+         3
+        </td>
+        <td>
+         2
+        </td>
+        <td>
+         8
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+    <p class="callout">
+     <strong>
+      Why the dashboard?
+     </strong>
+     It can combine the tracker and digest while prioritizing accessible, mobile-friendly use. Chatbot accuracy and browser-extension mobile limitations are reasons to defer those approaches.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Priority feed
+      </h3>
+      <p>
+       Highlight urgent deadlines with clear textual priority labels and dates.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Personal filters
+      </h3>
+      <p>
+       Allow users to select categories and see only relevant information.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Source verification
+      </h3>
+      <p>
+       Retain links to the original official notice and a visible update timestamp.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Digest and reminders
+      </h3>
+      <p>
+       Propose optional daily summaries; do not send unnecessary alerts by default.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Accessible design
+      </h3>
+      <p>
+       Text-first layout, contrast, responsive design and keyboard navigation.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Privacy by design
+      </h3>
+      <p>
+       Avoid collecting credentials or scraping private messages. Any future integration requires authorization.
+      </p>
+     </div>
+    </div>
+    <h3>
+     Feasibility and risk
+    </h3>
+    <p>
+     A prototype can use sample content. A real deployment would require approved data access, accountable moderation, update verification and security review. Start with a curated set of public or authorized links; never treat summaries as authoritative replacements.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Information accuracy
+      </h3>
+      <p>
+       Verify curated information, show timestamps and retain official links.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Privacy and permissions
+      </h3>
+      <p>
+       Do not collect credentials or access private academic systems without authorization.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Additional overload
+      </h3>
+      <p>
+       Use optional summaries and relevant filters rather than mandatory alerts.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="demo" id="demo">
+    <div class="kicker">
+     Interactive concept &middot; Not live
+    </div>
+    <h2>
+     Your academic dashboard.
+    </h2>
+    <p>
+     Try filtering fictional academic updates, marking items as reviewed and enabling text-first mode. No login or real student data is used.
+    </p>
+    <div class="dashboard">
+     <div class="dash-header">
+      <div>
+       <span class="kicker">
+        Student workspace
+       </span>
+       <h3>
+        My academic updates
+       </h3>
+      </div>
+      <span class="demo-tag">
+       Sample data
+      </span>
+     </div>
+     <div class="preview-stats">
+      <div>
+       <strong id="total-count">
+        5
+       </strong>
+       <span>
+        Updates
+       </span>
+      </div>
+      <div>
+       <strong id="priority-count">
+        2
+       </strong>
+       <span>
+        Unreviewed priority
+       </span>
+      </div>
+      <div>
+       <strong id="reviewed-count">
+        0
+       </strong>
+       <span>
+        Reviewed
+       </span>
+      </div>
+     </div>
+     <div class="controls">
+      <label for="category">
+       Category
+      </label>
+      <select id="category">
+       <option value="all">
+        All categories
+       </option>
+       <option value="deadline">
+        Deadlines
+       </option>
+       <option value="class">
+        Class updates
+       </option>
+       <option value="resource">
+        Resources
+       </option>
+       <option value="event">
+        Events
+       </option>
+      </select>
+      <button aria-pressed="false" id="urgent">
+       High priority only
+      </button>
+      <button aria-pressed="false" id="simple">
+       Text-first mode
+      </button>
+      <button id="reset">
+       Reset demo
+      </button>
+     </div>
+     <p class="small" id="count" role="status">
+      5 example updates
+     </p>
+     <article class="tile entry" data-cat="deadline" data-priority="high">
+      <div class="entry-top">
+       <div class="status">
+        High priority &middot; Deadline
+       </div>
+       <label class="review">
+        <input aria-label="Mark Assignment submission reminder as reviewed" type="checkbox"/>
+        Reviewed
+       </label>
+      </div>
+      <h3>
+       Assignment submission reminder
+      </h3>
+      <p>
+       Example: check the official submission instructions before the deadline.
+      </p>
+     </article>
+     <article class="tile entry" data-cat="class" data-priority="high">
+      <div class="entry-top">
+       <div class="status">
+        High priority &middot; Class update
+       </div>
+       <label class="review">
+        <input aria-label="Mark Tutorial timetable change as reviewed" type="checkbox"/>
+        Reviewed
+       </label>
+      </div>
+      <h3>
+       Tutorial timetable change
+      </h3>
+      <p>
+       Example: confirm the revised time with the original lecturer notice.
+      </p>
+     </article>
+     <article class="tile entry" data-cat="resource" data-priority="normal">
+      <div class="entry-top">
+       <div class="status normal-status">
+        Normal priority &middot; Resource
+       </div>
+       <label class="review">
+        <input aria-label="Mark Weekly learning materials as reviewed" type="checkbox"/>
+        Reviewed
+       </label>
+      </div>
+      <h3>
+       Weekly learning materials
+      </h3>
+      <p>
+       Example: organize reading resources into a weekly digest.
+      </p>
+     </article>
+     <article class="tile entry" data-cat="event" data-priority="normal">
+      <div class="entry-top">
+       <div class="status normal-status">
+        Normal priority &middot; Event
+       </div>
+       <label class="review">
+        <input aria-label="Mark Academic skills workshop as reviewed" type="checkbox"/>
+        Reviewed
+       </label>
+      </div>
+      <h3>
+       Academic skills workshop
+      </h3>
+      <p>
+       Example: review the workshop details when convenient.
+      </p>
+     </article>
+     <article class="tile entry" data-cat="resource" data-priority="normal">
+      <div class="entry-top">
+       <div class="status normal-status">
+        Normal priority &middot; Resource
+       </div>
+       <label class="review">
+        <input aria-label="Mark Digital accessibility guide as reviewed" type="checkbox"/>
+        Reviewed
+       </label>
+      </div>
+      <h3>
+       Digital accessibility guide
+      </h3>
+      <p>
+       Example: explore accessible learning resources.
+      </p>
+     </article>
+     <p class="small">
+      <a href="https://ebwise.mmu.edu.my/">
+       Visit official eBwise
+      </a>
+      &middot; Example items are not actual university announcements.
+     </p>
+     <noscript>
+      <p>
+       JavaScript is disabled. All sample updates remain readable; interactive controls require JavaScript.
+      </p>
+     </noscript>
+    </div>
+   </section>
+   <section id="presence">
+    <div class="kicker">
+     07 &middot; Digital presence planning
+    </div>
+    <h2>
+     A purposeful online report
+    </h2>
+    <p>
+     A static responsive website is proposed because it is inexpensive to host, easy to access from a browser, and supports a text-first structure without accounts. Navigation follows the eight brainstorming stages, with a prototype and references. The intended tone is clear, student-friendly and evidence-based.
+    </p>
+    <div class="grid">
+     <div class="tile">
+      <h3>
+       Accessibility target
+      </h3>
+      <p>
+       Follow applicable WCAG 2.2 AA criteria, including text contrast, keyboard operation, visible focus and reflow. Test before claiming conformance.
+      </p>
+      <a href="https://www.w3.org/TR/WCAG22/">
+       W3C WCAG 2.2
+      </a>
+     </div>
+     <div class="tile">
+      <h3>
+       Communication strategy
+      </h3>
+      <p>
+       Use concise headings, plain language, contextual source links, clearly labelled sample data and a consistent visual identity.
+      </p>
+     </div>
+     <div class="tile">
+      <h3>
+       Evaluation plan
+      </h3>
+      <p>
+       Ask consenting students to locate a sample deadline, filter a feed and open a source. Record task success and feedback; compare with the baseline where practical.
+      </p>
+     </div>
+    </div>
+    <p class="callout">
+     <strong>
+      Platform choice: GitHub Pages.
+     </strong>
+     A static HTML, CSS and JavaScript website supports custom accessible controls and versioned group contributions without requiring a database or app installation.
+    </p>
+   </section>
+   <section id="direction">
+    <div class="kicker">
+     08 &middot; Final direction
+    </div>
+    <h2>
+     One clearer way to access academic information
+    </h2>
+    <p>
+     CampusConnect proposes a lightweight and inclusive academic information organization layer for university students. It aims to improve visibility of important updates, reduce unnecessary checking and retain access to official sources. Actual benefits remain to be tested.
+    </p>
+    <div class="tile">
+     <h3>
+      Final project scope
+     </h3>
+     <p>
+      <strong>
+       Title:
+      </strong>
+      CampusConnect: Enhancing Student Learning Support Through Inclusive Digital Academic Information Management
+     </p>
+     <p>
+      <strong>
+       Audience:
+      </strong>
+      University students, particularly those facing information management and digital access barriers.
+     </p>
+     <p>
+      <strong>
+       Solution:
+      </strong>
+      An inclusive academic dashboard with organized resources, priority filtering and deadline tracking.
+     </p>
+     <p>
+      <strong>
+       Expected impact:
+      </strong>
+      Improved academic organization and more equitable access. Actual effectiveness requires evaluation.
+     </p>
+    </div>
+   </section>
+   <section id="team">
+    <div class="kicker">
+     Team and individual declarations
+    </div>
+    <h2>
+     Meet the project team
+    </h2>
+    <p>
+     Meet the contributors to CampusConnect. Each member's real name, photograph, student ID, assigned tasks and individual contribution statement must be provided before submission.
+    </p>
+    <div class="grid" id="members">
+     <article class="tile member" data-member="1">
+      <img alt="Placeholder for member 1 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
+      <h3>
+       [Member 1 &mdash; Full name]
+      </h3>
+      <p>
+       Student ID: [ID]
+      </p>
+      <p>
+       Assigned tasks: [actual tasks]
+      </p>
+      <p>
+       Individual contribution: [own write-up and evidence]
+      </p>
+     </article>
+     <article class="tile member" data-member="2">
+      <img alt="Placeholder for member 2 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
+      <h3>
+       [Member 2 &mdash; Full name]
+      </h3>
+      <p>
+       Student ID: [ID]
+      </p>
+      <p>
+       Assigned tasks: [actual tasks]
+      </p>
+      <p>
+       Individual contribution: [own write-up and evidence]
+      </p>
+     </article>
+     <article class="tile member" data-member="3">
+      <img alt="Placeholder for member 3 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
+      <h3>
+       [Member 3 &mdash; Full name]
+      </h3>
+      <p>
+       Student ID: [ID]
+      </p>
+      <p>
+       Assigned tasks: [actual tasks]
+      </p>
+      <p>
+       Individual contribution: [own write-up and evidence]
+      </p>
+     </article>
+     <article class="tile member" data-member="4">
+      <img alt="Placeholder for member 4 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
+      <h3>
+       [Member 4 &mdash; Full name]
+      </h3>
+      <p>
+       Student ID: [ID]
+      </p>
+      <p>
+       Assigned tasks: [actual tasks]
+      </p>
+      <p>
+       Individual contribution: [own write-up and evidence]
+      </p>
+     </article>
+     <article class="tile member" data-member="5">
+      <img alt="Placeholder for member 5 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
+      <h3>
+       [Member 5 &mdash; Full name]
+      </h3>
+      <p>
+       Student ID: [ID]
+      </p>
+      <p>
+       Assigned tasks: [actual tasks]
+      </p>
+      <p>
+       Individual contribution: [own write-up and evidence]
+      </p>
+     </article>
+     <article class="tile member" data-member="6">
+      <img alt="Placeholder for member 6 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
+      <h3>
+       [Member 6 &mdash; Full name]
+      </h3>
+      <p>
+       Student ID: [ID]
+      </p>
+      <p>
+       Assigned tasks: [actual tasks]
+      </p>
+      <p>
+       Individual contribution: [own write-up and evidence]
+      </p>
+     </article>
+    </div>
+    <p class="small">
+     Remove the sixth card if there are five members. Use actual consented photos with meaningful alternative text.
+    </p>
+    <h3>
+     Collaboration record
+    </h3>
+    <p>
+     [Add actual Whiteboard link, key iteration evidence, dates, and team-approved contribution records.]
+    </p>
+    <div class="note">
+     <strong>
+      Whiteboard evidence:
+     </strong>
+     add the actual share link, screenshot and a short description of a real decision or refinement. Do not present sample discussion prompts as completed collaboration.
+    </div>
+   </section>
+   <section id="refs">
+    <div class="kicker">
+     Sources
+    </div>
+    <h2>
+     References
+    </h2>
+    <p>
+     Department of Statistics Malaysia.
+     <a href="https://www.dosm.gov.my/portal-main/release-content/ict-use-and-access-by-individuals-and-households-survey-report-2025">
+      ICT Use and Access by Individuals and Households Survey Report, 2025.
+     </a>
+    </p>
+    <p>
+     <a href="https://doi.org/10.1080/0144929X.2022.2126948">
+      How do students use digital technology to manage their university-based data: strategies, accumulation difficulties and feelings of overload?
+     </a>
+    </p>
+    <p>
+     <a href="https://doi.org/10.1080/17439884.2024.2414055">
+      The student as user: mapping student experiences of platformisation in higher education.
+     </a>
+    </p>
+    <p>
+     Multimedia University.
+     <a href="https://nice.mmu.edu.my/services/">
+      NICE Services.
+     </a>
+    </p>
+    <p>
+     World Wide Web Consortium.
+     <a href="https://www.w3.org/TR/WCAG22/">
+      Web Content Accessibility Guidelines (WCAG) 2.2.
+     </a>
+    </p>
+    <p class="small">
+     Verify full publication metadata and apply the citation style requested by your lecturer. All interface examples are original fictional content; no third-party photos are used in this starter.
+    </p>
+   </section>
+  </main>
+  <footer>
+   <div class="footer-inner">
+    <div>
+     <strong>
+      CampusConnect.
+     </strong>
+     <p>
+      One Campus. One Connection. No Student Left Behind.
+     </p>
+    </div>
+    <p>
+     LDCW6123 &middot; T2630 &middot; Independent student project
+     <br/>
+     Not an official MMU service.
+    </p>
+    <a href="#">
+     Back to top &uarr;
+    </a>
+   </div>
+  </footer>
+  <script defer="" src="assets/script.js">
+  </script>
+ </body>
+</html>
