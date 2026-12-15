@@ -332,6 +332,28 @@
                 display: none !important;
             }
 
+            /* Team Members - 3 Columns Layout */
+            #members {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 20px;
+                align-items: stretch;
+            }
+
+            /* Tablet - 2 Columns */
+            @media (max-width: 768px) {
+                #members {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                }
+            }
+
+            /* Mobile - 1 Column */
+            @media (max-width: 480px) {
+                #members {
+                    grid-template-columns: 1fr;
+                }
+            }
+
             @media (max-width:680px) {
                 .hero {
                     grid-template-columns: 1fr;
@@ -890,7 +912,7 @@
                     <p class="hero-sub">Enhancing Student Learning Support Through Inclusive Digital Academic Information Management</p>
                     <p>Find what matters, organize academic deadlines and make learning information easier to access. A student-led concept that complements existing university services.</p>
                     <div class="hero-actions"><a class="cta" href="#demo">Try the prototype <span aria-hidden="true">↗</span></a><a class="secondary-cta" href="#issue">Explore the project ↓</a></div>
-                    <p class="micro">Independent student project · No live university integration</p>
+                    
                 </div>
                 <div aria-label="Illustrative dashboard preview" class="preview">
                     <div class="preview-top"><span class="small">CAMPUSCONNECT / STUDENT VIEW</span><span class="demo-tag">Concept</span></div>
@@ -941,9 +963,9 @@
                 <p>Our eight-stage brainstorming board records the issue selection, problem, inclusion considerations, sources, intended users, technology choices, digital presence plan and final direction.</p>
                 <figure class="board-figure">
                     <a href="assets/whiteboard-group8.png" rel="noopener" target="_blank"><img alt="Group 8 project planning Whiteboard with eight sections covering issue selection, problem identification, digital inclusion and exclusion, findings, target audience, technology and solutions, digital presence planning, and final direction." height="954" loading="lazy" src="assets/whiteboard-group8.png" width="1587"/></a>
-                    <figcaption>Group 8’s completed Microsoft Whiteboard, supplied by the project team. Select the image to view it at full size. The eight report sections below provide a readable text explanation.</figcaption>
+                    <figcaption>Select the image to view it at full size. The eight report sections below provide a readable text explanation.</figcaption>
                 </figure>
-                <p><strong>Microsoft Whiteboard share link:</strong> [Insert actual lecturer-accessible link]</p>
+                <p><strong>Microsoft Whiteboard share link:</strong> https://mmuedumy-my.sharepoint.com/:wb:/g/personal/liew_tze_chien1_student_mmu_edu_my/IQCbdSUpTs3YT74psCakPRHHAfw7VHBF-LW1A3XFvFLN7zE?e=EcTQv6</p>
             </section>
 
             <!-- 01. Issue selection -->
@@ -1089,8 +1111,7 @@
                         <p><a href="https://nice.mmu.edu.my/services/">MMU NICE services</a></p>
                     </div>
                 </div>
-                <h3>Evidence limitations</h3>
-                <div class="note"><strong>Scope of evidence:</strong> The Whiteboard records secondary research and source links. No local survey results are reported here; the extent of information overload among MMU students remains unmeasured.</div>
+                
             </section>
 
             <!-- 05. Target audience -->
@@ -1112,7 +1133,7 @@
                         <p>Students with limited connectivity, older devices, accessibility needs, language barriers or restricted time.</p>
                     </div>
                 </div>
-                <p class="small">These are proposed audience segments. Validate them using actual student feedback.</p>
+                
                 <h3 class="subheading">Illustrative student personas</h3>
                 <div class="grid">
                     <div class="tile">
@@ -1138,10 +1159,10 @@
             <section id="solution">
                 <div class="kicker">06 · Technology and solution</div>
                 <h2>Organize, prioritize, verify</h2>
-                <p>CampusConnect proposes an inclusive academic dashboard with a smart priority feed, deadline tracker, subject filtering, daily information digest, official source links and a low-data, accessible interface. Group 8 compared five technology ideas and selected the following direction.</p>
+                <p>CampusConnect proposes an inclusive academic dashboard with a smart priority feed, deadline tracker, subject filtering, daily information digest, official source links and a low-data, accessible interface. We compared five technology ideas and selected the following direction.</p>
                 <div aria-label="Proposed solution evaluation" class="tablewrap" role="region" tabindex="0">
                     <table>
-                        <caption>Qualitative evaluation recorded in Group 8’s Whiteboard</caption>
+                        <caption>Qualitative evaluation recorded in Our's Whiteboard</caption>
                         <thead>
                             <tr>
                                 <th scope="col">Technology idea</th>
@@ -1225,7 +1246,7 @@
 
             <!-- Interactive dashboard prototype -->
             <section class="demo" id="demo">
-                <div class="kicker">Interactive concept · Not live</div>
+                <div class="kicker">Interactive concept</div>
                 <h2>Your academic dashboard.</h2>
                 <p>Try filtering fictional academic updates, marking items as reviewed and enabling text-first mode. No login or real student data is used.</p>
                 <div class="dashboard">
@@ -1295,7 +1316,7 @@
                 <div class="kicker">07 · Digital presence planning</div>
                 <h2>A purposeful online report</h2>
                 <p><strong>Whiteboard plan:</strong> Website as the main hub; GitHub Pages; HTML, CSS and JavaScript; research and references; an interactive prototype. The design strategy emphasizes simplicity, mobile responsiveness, accessible navigation, clear visual hierarchy and professional branding.</p>
-                <p class="small">The Whiteboard asks whether to include an interactive dashboard demonstration. This website contains one as a proposed implementation of that idea.</p>
+                
                 <p>A static responsive website is proposed because it is inexpensive to host, easy to access from a browser, and supports a text-first structure without accounts. Navigation follows the eight brainstorming stages, with a prototype and references. The intended tone is clear, student-friendly and evidence-based.</p>
                 <div class="grid">
                     <div class="tile">
@@ -1336,56 +1357,138 @@
             <!-- Team members and individual declarations -->
             <section id="team">
                 <div class="kicker">Team and individual declarations</div>
-                <h2>Meet the project team</h2>
-                <p>Meet the contributors to CampusConnect. Each member's real name, photograph, student ID, assigned tasks and individual contribution statement must be provided before submission.</p>
+                <h2>The project team</h2>
                 <div class="grid" id="members">
                     <article class="tile member" data-member="1">
                         <img alt="Placeholder for member 1 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
-                        <h3>[Member 1 — Full name]</h3>
-                        <p>Student ID: [ID]</p>
-                        <p>Assigned tasks: [actual tasks]</p>
-                        <p>Individual contribution: [own write-up and evidence]</p>
+                        <h3>[Member 1 — Sky Voon Kai Fung]</h3>
+                        <p>Student ID: 263UC243T4</p>
+                        <p><Strong>Assigned tasks:</Strong></p>
+                        <ul>
+                            <li>Coordinate group activities and project progress.</li>
+                            <li>Manage issue selection and problem identification.</li>
+                            <li>Develop website Sections 1 and 2.</li>
+                            <li>Coordinate the final report and submission.</li>
+                        </ul>
+                        <p><strong>Individual Contribution:</strong></p>
+                        <p>
+                            I coordinated group activities, organised project discussions
+                            and monitored the overall project progress. I contributed to
+                            issue selection, problem identification and the development of
+                            the corresponding website sections. I also reviewed the final
+                            project content, coordinated the preparation of the report
+                            and ensured that the submission requirements were addressed.
+                        </p>
                     </article>
                     <article class="tile member" data-member="2">
                         <img alt="Placeholder for member 2 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
-                        <h3>[Member 2 — Full name]</h3>
-                        <p>Student ID: [ID]</p>
-                        <p>Assigned tasks: [actual tasks]</p>
-                        <p>Individual contribution: [own write-up and evidence]</p>
+                        <h3>[Member 2 — Liew Tze Chien</h3>
+                        <p>Student ID: 263UC2435R</p>
+                        <p><Strong>Assigned tasks:</Strong></p>
+                        <ul>
+                            <li>Analyse digital inclusion, exclusion and digital divide.</li>
+                            <li>Identify target audiences, needs and challenges.</li>
+                            <li>Develop website Sections 3 and 5.</li>
+                            <li>Recommend accessibility and inclusion strategies.</li>
+                        </ul>
+                        <p><strong>Individual Contribution:</strong></p>
+                        <p>
+                            I analysed digital inclusion, digital exclusion and the digital
+                            divide affecting university students. I identified the target
+                            audience, their needs and challenges, and proposed appropriate
+                            accessibility strategies. I also developed the digital inclusion
+                            and target audience sections of the website and contributed
+                            suggestions to improve the inclusiveness of CampusConnect.
+                        </p>
                     </article>
                     <article class="tile member" data-member="3">
                         <img alt="Placeholder for member 3 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
-                        <h3>[Member 3 — Full name]</h3>
-                        <p>Student ID: [ID]</p>
-                        <p>Assigned tasks: [actual tasks]</p>
-                        <p>Individual contribution: [own write-up and evidence]</p>
+                        <h3>[Member 3 — ROESWARAN A/L SANDARASAGARAN</h3>
+                        <p>Student ID: 263UC2429F</p>
+                        <p><Strong>Assigned tasks:</Strong></p>
+                        <ul>
+                            <li>Collect relevant academic and official research sources.</li>
+                            <li>Analyse research findings and supporting information.</li>
+                            <li>Develop website Section 4 and research visualisations.</li>
+                            <li>Manage references, citations and source verification.</li>
+                        </ul>
+                        <p><strong>Individual Contribution:</strong></p>
+                        <p>
+                            I collected and reviewed relevant academic articles, official
+                            statistics and reliable online resources to support the project.
+                            I analysed the research findings and organised the supporting
+                            information for the website. I also developed the information
+                            and findings section, prepared research visualisations and
+                            verified the accuracy of references and citations.
+                        </p>
                     </article>
                     <article class="tile member" data-member="4">
                         <img alt="Placeholder for member 4 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
-                        <h3>[Member 4 — Full name]</h3>
-                        <p>Student ID: [ID]</p>
-                        <p>Assigned tasks: [actual tasks]</p>
-                        <p>Individual contribution: [own write-up and evidence]</p>
+                        <h3>[Member 4 — Shrrihan Surendran]</h3>
+                        <p>Student ID: 263UC2665B</p>
+                        <p><Strong>Assigned tasks:</Strong></p>
+                        <ul>
+                            <li>Generate and evaluate technology-based solutions.</li>
+                            <li>Define CampusConnect features and functionalities.</li>
+                            <li>Develop website Section 6.</li>
+                            <li>Develop the interactive academic dashboard prototype.</li>
+                        </ul>
+                        <p><strong>Individual Contribution:</strong></p>
+                        <p>
+                            I proposed and evaluated different technology-based solutions
+                            to address academic information overload. I contributed to
+                            selecting the inclusive academic dashboard and defining its
+                            main features and functionalities. I also developed the
+                            technology and solution section of the website and implemented
+                            the interactive CampusConnect dashboard prototype.
+                        </p>
                     </article>
                     <article class="tile member" data-member="5">
                         <img alt="Placeholder for member 5 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
-                        <h3>[Member 5 — Full name]</h3>
-                        <p>Student ID: [ID]</p>
-                        <p>Assigned tasks: [actual tasks]</p>
-                        <p>Individual contribution: [own write-up and evidence]</p>
+                        <h3>[Member 5 — THARHUN A/L  TAMILSELVAN</h3>
+                        <p>Student ID: 263UC242HC</p>
+                        <p><Strong>Assigned tasks:</Strong></p>
+                        <ul>
+                            <li>Plan the website's digital presence strategy.</li>
+                            <li>Design the website layout, branding and navigation.</li>
+                            <li>Develop website Section 7 and responsive interfaces.</li>
+                            <li>Integrate website content and publish using GitHub Pages.</li>
+                        </ul>
+                        <p><strong>Individual Contribution:</strong></p>
+                        <p>
+                            I planned the digital presence strategy and designed the
+                            website's layout, visual identity and navigation structure.
+                            I developed responsive interfaces to improve usability across
+                            different devices. I also integrated the project content,
+                            developed the digital presence planning section and managed
+                            the website deployment through GitHub Pages.
+                        </p>
                     </article>
                     <article class="tile member" data-member="6">
                         <img alt="Placeholder for member 6 photograph" class="photo" height="88" src="assets/member-placeholder.svg" width="88"/>
-                        <h3>[Member 6 — Full name]</h3>
-                        <p>Student ID: [ID]</p>
-                        <p>Assigned tasks: [actual tasks]</p>
-                        <p>Individual contribution: [own write-up and evidence]</p>
+                        <h3>[Member 6 — Nishant a/L SIVALINGAM]</h3>
+                        <p>Student ID: 263UC242PL</p>
+                        <p><Strong>Assigned tasks:</Strong></p>
+                        <ul>
+                            <li>Summarise the final project direction and expected impact.</li>
+                            <li>Develop website Section 8 and collaboration documentation.</li>
+                            <li>Conduct website functionality, usability and accessibility testing.</li>
+                            <li>Coordinate presentation recording and video preparation.</li>
+                        </ul>
+                        <p><strong>Individual Contribution:</strong></p>
+                        <p>
+                            I summarised the final project direction and documented the
+                            expected outcomes of CampusConnect. I developed the final
+                            direction section and organised the collaboration evidence.
+                            I also conducted website functionality, usability and
+                            accessibility testing, identified areas for improvement and
+                            coordinated the preparation and recording of the group
+                            presentation.
+                        </p>
                     </article>
                 </div>
-                <p class="small">Remove the sixth card if there are five members. Use actual consented photos with meaningful alternative text.</p>
-                <h3>Collaboration record</h3>
-                <p>[Add the actual Whiteboard share link and each member's verified contribution details.]</p>
-                <div class="note"><strong>Whiteboard evidence:</strong> <a href="#whiteboard">View Group 8's completed planning board.</a> The screenshot records project decisions; individual authorship and discussion history should be verified in the original shared board.</div>
+                
+                
             </section>
 
             <!-- References -->
@@ -1397,7 +1500,7 @@
                 <p><a href="https://doi.org/10.1080/17439884.2024.2414055">The student as user: mapping student experiences of platformisation in higher education.</a></p>
                 <p>Multimedia University. <a href="https://nice.mmu.edu.my/services/">NICE Services.</a></p>
                 <p>World Wide Web Consortium. <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2.</a></p>
-                <p class="small">Verify full publication metadata and apply the citation style requested by your lecturer. All interface examples are original fictional content; no third-party photos are used in this starter.</p>
+                
             </section>
         </main>
         <!-- Footer -->
